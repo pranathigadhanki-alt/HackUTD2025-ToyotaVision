@@ -176,19 +176,15 @@ The dashboard features a model carousel, sales metrics, and the Yota chatbot for
 ### Virtual Drive Simulator
 Experience realistic driving with seasonal weather, dynamic speed physics, engine audio, and an optional satellite map overlay.
 
-<p align="center">
-  <img src="src/images/kisspng-2-19-toyota-camry-le-car-latest-2-18-toyota-camry-invoice-price-best-new-cars-for-5be578b176b219.6032044315417652974862.jpg" alt="Toyota Camry" width="400" />
-</p>
-
 ---
 
 ## Team
 
-Built at **HackUTD 2025** for the Toyota challenge.
-
-| Name | Role |
-|------|------|
-| **Pranathi Gadhanki** | Full-Stack Developer |
+| Name | GitHub |
+|------|--------|
+| Pranathi Gadhanki | [@pranathigadhanki-alt](https://github.com/pranathigadhanki-alt) |
+| Akshitha Jakka | [@Sharc07](https://github.com/Sharc07) |
+| vedaSarayu | [@vedaSarayu](https://github.com/vedaSarayu) |
 
 ---
 
